@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piezoelectric Footstep Security Alarm | Advanced Intrusion Detection System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>SecureStep</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#problem" class="nav-link">Problem</a></li>
+                <li><a href="#solution" class="nav-link">Solution</a></li>
+                <li><a href="#components" class="nav-link">Components</a></li>
+                <li><a href="#benefits" class="nav-link">Benefits</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-shield-alt"></i>
+                <span>Innovation Project 2025</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="gradient-text">Piezoelectric Footstep</span><br>
+                Security Alarm
+            </h1>
+            <p class="hero-subtitle">Low-Cost, Portable Intrusion Detection for Remote & Restricted Areas</p>
+            <p class="hero-description">Advanced footstep detection system with instant SMS alerts - No Internet Required</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-label">Detection Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Hours Operational</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="0">0</div>
+                    <div class="stat-label">False Alarms</div>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#solution" class="btn btn-primary">
+                    <span>Discover Solution</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#components" class="btn btn-secondary">
+                    <span>View Components</span>
+                    <i class="fas fa-microchip"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Project Overview</span>
+                <h2 class="section-title">Understanding the Vision Behind Our System</h2>
+                <p class="section-description">A revolutionary approach to security monitoring</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon-box">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Smart Detection</h3>
+                    <p>This project presents a low-cost, portable footstep detection and instant alert system designed for security-sensitive or remote areas lacking internet infrastructure.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-box">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Reliable Alerts</h3>
+                    <p>The system aims to reliably detect human presence and immediately notify personnel, making it ideal for off-grid surveillance and intruder detection in restricted locations.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-box">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Dual Alert System</h3>
+                    <p>Once a valid footstep is detected, Arduino UNO activates a local buzzer for immediate audible warning and simultaneously sends a real-time SMS alert via GSM Module.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Existing Systems Section -->
+    <section class="existing-systems">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Current Landscape</span>
+                <h2 class="section-title">Existing Security Systems</h2>
+            </div>
+            <div class="systems-grid">
+                <div class="system-card">
+                    <i class="fas fa-video"></i>
+                    <h3>CCTV Surveillance</h3>
+                    <p>Cameras monitor the area continuously and require human operators to analyze footage.</p>
+                </div>
+                <div class="system-card">
+                    <i class="fas fa-thermometer-half"></i>
+                    <h3>IR/Motion Sensors</h3>
+                    <p>Detect movement based on heat signatures or motion but are prone to false triggers from animals or environmental changes.</p>
+                </div>
+            </div>
+
+            <div class="drawbacks">
+                <h3>Drawbacks of Existing Systems</h3>
+                <div class="drawbacks-grid">
+                    <div class="drawback-item">
+                        <i class="fas fa-dollar-sign"></i>
+                        <p><strong>High Cost:</strong> CCTV and advanced sensors are expensive to install and maintain.</p>
+                    </div>
+                    <div class="drawback-item">
+                        <i class="fas fa-plug"></i>
+                        <p><strong>Constant Power Requirement:</strong> Most systems need continuous electricity, difficult in remote/off-grid areas.</p>
+                    </div>
+                    <div class="drawback-item">
+                        <i class="fas fa-wifi"></i>
+                        <p><strong>Internet Dependency:</strong> Modern surveillance often relies on internet for monitoring and alerts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Challenge</span>
+                <h2 class="section-title">The Problem We're Solving</h2>
+                <p class="section-description">Addressing critical security gaps</p>
+            </div>
+            <div class="problem-content">
+                <div class="problem-header">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Critical Areas at Risk</h3>
+                    <p>Power stations, data centers, and restricted facilities need strong security solutions.</p>
+                </div>
+
+                <div class="weaknesses">
+                    <h4>Traditional System Weaknesses:</h4>
+                    <div class="weakness-grid">
+                        <div class="weakness-item">
+                            <i class="fas fa-eye-slash"></i>
+                            <h5>Blind Spots</h5>
+                            <p>Cameras/tripwires fail in fog, bad weather, darkness, or with obstructions.</p>
+                        </div>
+                        <div class="weakness-item">
+                            <i class="fas fa-bell-slash"></i>
+                            <h5>High False Alarms</h5>
+                            <p>Triggered by wildlife, wind, or debris.</p>
+                        </div>
+                        <div class="weakness-item">
+                            <i class="fas fa-tools"></i>
+                            <h5>High Maintenance</h5>
+                            <p>Requires frequent cleaning and repair, increasing operational costs.</p>
+                        </div>
+                        <div class="weakness-item">
+                            <i class="fas fa-user-secret"></i>
+                            <h5>Evasion Risk</h5>
+                            <p>Vulnerable to evasion by intruders.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="solution">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Innovation</span>
+                <h2 class="section-title">Our Solution</h2>
+                <p class="section-description">Transforming security through piezoelectric technology</p>
+            </div>
+            <div class="solution-header">
+                <h3>The Piezoelectric Footstep Security Alarm</h3>
+                <p class="solution-tagline">A smart, reliable, and cost-effective security upgrade for restricted areas</p>
+            </div>
+
+            <div class="how-it-works">
+                <h4><i class="fas fa-cog"></i> How it Works:</h4>
+                <p class="works-description">Uses hidden pressure sensors that react only to footsteps.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <h4>Stealthy</h4>
+                    <p>Completely hidden, hard to detect or disable.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Resilient</h4>
+                    <p>Immune to weather, fog, darkness, and visual obstructions. Very low false alarms.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h4>Low Maintenance</h4>
+                    <p>No exposed parts to clean or repair frequently.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h4>Dual Alert</h4>
+                    <p>Local buzzer + remote SMS to security personnel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Components Section -->
+    <section id="components" class="components">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technology Stack</span>
+                <h2 class="section-title">Key Components</h2>
+                <p class="section-description">Built with cutting-edge hardware</p>
+            </div>
+            <div class="components-grid">
+                <div class="component-card" data-component="piezo">
+                    <div class="component-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Piezoelectric Sensors</h3>
+                    <p class="component-subtitle">(e.g., Piezo Discs)</p>
+                    <p>The "ears" of the system</p>
+                </div>
+
+                <div class="component-card" data-component="arduino">
+                    <div class="component-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Arduino Uno/Nano</h3>
+                    <p class="component-subtitle">The "brain"</p>
+                    <p>Processes sensor data, controls alerts</p>
+                </div>
+
+                <div class="component-card" data-component="gsm">
+                    <div class="component-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>GSM Module (SIM800L)</h3>
+                    <p class="component-subtitle">The "voice"</p>
+                    <p>Sends SMS alerts</p>
+                </div>
+
+                <div class="component-card" data-component="buzzer">
+                    <div class="component-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h3>Buzzer</h3>
+                    <p class="component-subtitle">The "mouth"</p>
+                    <p>Local audible alarm</p>
+                </div>
+
+                <div class="component-card" data-component="protection">
+                    <div class="component-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Protection Circuitry</h3>
+                    <p class="component-subtitle">Safety First</p>
+                    <p>Resistors (1kΩ, 10kΩ, 100kΩ), Zener Diode - essential for Arduino safety</p>
+                </div>
+
+                <div class="component-card" data-component="power">
+                    <div class="component-icon">
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                    <h3>Power Supply</h3>
+                    <p class="component-subtitle">Reliability</p>
+                    <p>Dual source for reliability</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Component Details Modal -->
+    <div id="componentModal" class="component-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <h2 id="modalTitle">Component Name</h2>
+                    <div class="component-image">
+                        <img id="modalImage" src="" alt="Component">
+                    </div>
+                </div>
+                <div class="modal-right">
+                    <div class="modal-section">
+                        <h3><i class="fas fa-info-circle"></i> General Description</h3>
+                        <p id="modalDescription"></p>
+                    </div>
+                    <div class="modal-section">
+                        <h3><i class="fas fa-cogs"></i> How It Works</h3>
+                        <p id="modalWorking"></p>
+                    </div>
+                    <div class="modal-section">
+                        <h3><i class="fas fa-project-diagram"></i> Role in Project</h3>
+                        <p id="modalRole"></p>
+                    </div>
+                    <div class="modal-section">
+                        <h3><i class="fas fa-list-ol"></i> Workflow</h3>
+                        <ol id="modalWorkflow"></ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- System Workflow Section -->
+    <section class="workflow-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Process Flow</span>
+                <h2 class="section-title">System Workflow</h2>
+                <p class="section-description">Step-by-step operation of the security system</p>
+            </div>
+            <div class="workflow-container">
+                <div class="workflow-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                    <h3>Footstep Detection</h3>
+                    <p>Piezoelectric sensors detect pressure from footsteps and convert mechanical energy into electrical signals</p>
+                </div>
+                <div class="workflow-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Signal Processing</h3>
+                    <p>Arduino processes the analog signals, filters out noise, and validates if it's a genuine footstep pattern</p>
+                </div>
+                <div class="workflow-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Local Alert</h3>
+                    <p>Buzzer is activated immediately to provide on-site audible warning to deter intruders</p>
+                </div>
+                <div class="workflow-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-sms"></i>
+                    </div>
+                    <h3>SMS Notification</h3>
+                    <p>GSM module sends real-time SMS alerts to security personnel with timestamp and location details</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Working Model Section -->
+    <section class="model-3d-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interactive Diagram</span>
+                <h2 class="section-title">Real-Time Connection Diagram</h2>
+                <p class="section-description">Live visualization of component connections and signal flow</p>
+            </div>
+            
+            <div class="simulation-controls">
+                <button id="triggerSensor" class="trigger-btn">
+                    <i class="fas fa-hand-pointer"></i> Touch Sensor to Trigger Alert (Auto-Running)
+                </button>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span id="systemStatus">System Ready - Waiting for footstep...</span>
+                </div>
+            </div>
+            
+            <div class="circuit-diagram-container">
+                <svg id="circuit-diagram" viewBox="0 0 1200 600">
+                    <!-- Background grid -->
+                    <defs>
+                        <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(99, 102, 241, 0.1)" stroke-width="0.5"/>
+                        </pattern>
+                        
+                        <!-- Glow filter -->
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                        
+                        <!-- Pulse animation -->
+                        <linearGradient id="pulseGradient">
+                            <stop offset="0%" stop-color="#6366f1">
+                                <animate attributeName="stop-color" values="#6366f1; #ec4899; #6366f1" dur="2s" repeatCount="indefinite"/>
+                            </stop>
+                            <stop offset="100%" stop-color="#8b5cf6">
+                                <animate attributeName="stop-color" values="#8b5cf6; #6366f1; #8b5cf6" dur="2s" repeatCount="indefinite"/>
+                            </stop>
+                        </linearGradient>
+                    </defs>
+                    
+                    <rect width="1200" height="600" fill="url(#grid)"/>
+                    
+                    <!-- Piezoelectric Sensor 1 -->
+                    <g id="piezo1" class="component">
+                        <rect x="50" y="100" width="120" height="80" rx="10" fill="rgba(192, 192, 192, 0.2)" stroke="#c0c0c0" stroke-width="2"/>
+                        <circle cx="110" cy="140" r="25" fill="rgba(192, 192, 192, 0.3)" stroke="#c0c0c0" stroke-width="2"/>
+                        <text x="110" y="120" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">PIEZO</text>
+                        <text x="110" y="165" text-anchor="middle" fill="#cbd5e1" font-size="10">Sensor 1</text>
+                        <circle cx="170" cy="140" r="5" fill="#6366f1" class="connection-point"/>
+                    </g>
+                    
+                    <!-- Piezoelectric Sensor 2 -->
+                    <g id="piezo2" class="component">
+                        <rect x="50" y="420" width="120" height="80" rx="10" fill="rgba(192, 192, 192, 0.2)" stroke="#c0c0c0" stroke-width="2"/>
+                        <circle cx="110" cy="460" r="25" fill="rgba(192, 192, 192, 0.3)" stroke="#c0c0c0" stroke-width="2"/>
+                        <text x="110" y="440" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">PIEZO</text>
+                        <text x="110" y="485" text-anchor="middle" fill="#cbd5e1" font-size="10">Sensor 2</text>
+                        <circle cx="170" cy="460" r="5" fill="#6366f1" class="connection-point"/>
+                    </g>
+                    
+                    <!-- Arduino -->
+                    <g id="arduino" class="component">
+                        <rect x="450" y="250" width="180" height="100" rx="10" fill="rgba(0, 102, 204, 0.2)" stroke="#0066cc" stroke-width="3"/>
+                        <rect x="465" y="265" width="150" height="70" rx="5" fill="rgba(0, 102, 204, 0.3)"/>
+                        <text x="540" y="290" text-anchor="middle" fill="#fff" font-size="16" font-weight="bold">ARDUINO</text>
+                        <text x="540" y="310" text-anchor="middle" fill="#cbd5e1" font-size="12">UNO/NANO</text>
+                        <text x="540" y="328" text-anchor="middle" fill="#10b981" font-size="10">PROCESSING...</text>
+                        <!-- Input pins -->
+                        <circle cx="450" cy="280" r="5" fill="#6366f1" class="connection-point"/>
+                        <circle cx="450" cy="320" r="5" fill="#6366f1" class="connection-point"/>
+                        <!-- Output pins -->
+                        <circle cx="630" cy="280" r="5" fill="#ec4899" class="connection-point"/>
+                        <circle cx="630" cy="320" r="5" fill="#ec4899" class="connection-point"/>
+                    </g>
+                    
+                    <!-- GSM Module -->
+                    <g id="gsm" class="component">
+                        <rect x="850" y="100" width="150" height="100" rx="10" fill="rgba(0, 204, 102, 0.2)" stroke="#00cc66" stroke-width="2"/>
+                        <rect x="865" y="120" width="40" height="60" rx="3" fill="rgba(0, 204, 102, 0.3)"/>
+                        <line x1="885" y1="115" x2="885" y2="95" stroke="#00cc66" stroke-width="2"/>
+                        <circle cx="885" cy="90" r="3" fill="#00cc66"/>
+                        <text x="925" y="140" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">GSM</text>
+                        <text x="925" y="160" text-anchor="middle" fill="#cbd5e1" font-size="11">SIM800L</text>
+                        <text x="925" y="178" text-anchor="middle" fill="#10b981" font-size="9">SENDING SMS...</text>
+                        <circle cx="850" cy="150" r="5" fill="#ec4899" class="connection-point"/>
+                    </g>
+                    
+                    <!-- Buzzer -->
+                    <g id="buzzer" class="component">
+                        <rect x="850" y="400" width="120" height="100" rx="10" fill="rgba(255, 204, 0, 0.2)" stroke="#ffcc00" stroke-width="2"/>
+                        <circle cx="910" cy="450" r="30" fill="rgba(255, 204, 0, 0.3)" stroke="#ffcc00" stroke-width="2"/>
+                        <path d="M 895 445 L 925 445 L 925 455 L 895 455 Z" fill="#ffcc00"/>
+                        <text x="910" y="430" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold">BUZZER</text>
+                        <text x="910" y="485" text-anchor="middle" fill="#cbd5e1" font-size="10">Alert System</text>
+                        <circle cx="850" cy="450" r="5" fill="#ec4899" class="connection-point"/>
+                    </g>
+                    
+                    <!-- Mobile Phone -->
+                    <g id="mobile" class="component">
+                        <rect x="1020" y="220" width="140" height="200" rx="15" fill="rgba(30, 41, 59, 0.9)" stroke="#475569" stroke-width="3"/>
+                        <rect x="1035" y="240" width="110" height="160" rx="5" fill="rgba(15, 23, 42, 0.95)" stroke="#334155" stroke-width="1"/>
+                        
+                        <!-- Phone screen content -->
+                        <rect x="1040" y="245" width="100" height="20" rx="3" fill="rgba(99, 102, 241, 0.3)"/>
+                        <text x="1090" y="258" text-anchor="middle" fill="#fff" font-size="8" font-weight="bold">Security Alert</text>
+                        
+                        <!-- SMS Message -->
+                        <g id="smsMessage" opacity="0">
+                            <rect x="1045" y="270" width="90" height="60" rx="5" fill="rgba(16, 185, 129, 0.2)" stroke="#10b981" stroke-width="1"/>
+                            <text x="1050" y="283" fill="#10b981" font-size="7" font-weight="bold">⚠ ALERT!</text>
+                            <text x="1050" y="293" fill="#cbd5e1" font-size="6">Intruder Detected!</text>
+                            <text x="1050" y="303" fill="#cbd5e1" font-size="6">Location: Sensor 1</text>
+                            <text x="1050" y="313" fill="#cbd5e1" font-size="6">Time: Just now</text>
+                            <text x="1050" y="323" fill="#cbd5e1" font-size="6">Action Required</text>
+                        </g>
+                        
+                        <!-- Signal waves -->
+                        <g id="signalWaves" opacity="0">
+                            <path d="M 1050 360 Q 1055 355 1060 360" fill="none" stroke="#10b981" stroke-width="1.5"/>
+                            <path d="M 1045 365 Q 1055 355 1065 365" fill="none" stroke="#10b981" stroke-width="1.5"/>
+                            <path d="M 1040 370 Q 1055 355 1070 370" fill="none" stroke="#10b981" stroke-width="1.5"/>
+                        </g>
+                        
+                        <!-- Phone button -->
+                        <circle cx="1090" cy="405" r="8" fill="rgba(99, 102, 241, 0.5)" stroke="#6366f1" stroke-width="1"/>
+                        
+                        <text x="1090" y="195" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="bold">📱 Mobile</text>
+                        <circle cx="890" cy="280" r="5" fill="#ec4899" class="connection-point" opacity="0.3"/>
+                    </g>
+                    
+                    <!-- GSM to Mobile connection (wireless) -->
+                    <g id="wirelessConnection" opacity="0">
+                        <path d="M 1000 150 Q 1050 185 1020 240" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="5,5" class="wireless-signal"/>
+                    </g>
+                    
+                    <!-- Power Supply -->
+                    <g id="power" class="component">
+                        <rect x="450" y="50" width="100" height="80" rx="10" fill="rgba(51, 51, 51, 0.2)" stroke="#333" stroke-width="2"/>
+                        <rect x="470" y="70" width="60" height="40" rx="3" fill="rgba(51, 51, 51, 0.4)"/>
+                        <rect x="495" y="63" width="10" height="10" fill="#ff0000"/>
+                        <text x="500" y="125" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">POWER</text>
+                        <circle cx="500" cy="130" r="5" fill="#ff0000" class="connection-point"/>
+                    </g>
+                    
+                    <!-- Connection Wires -->
+                    <!-- Piezo1 to Arduino -->
+                    <path id="wire1" d="M 170 140 L 300 140 L 300 280 L 450 280" 
+                          fill="none" stroke="url(#pulseGradient)" stroke-width="3" class="wire"/>
+                    
+                    <!-- Piezo2 to Arduino -->
+                    <path id="wire2" d="M 170 460 L 300 460 L 300 320 L 450 320" 
+                          fill="none" stroke="url(#pulseGradient)" stroke-width="3" class="wire"/>
+                    
+                    <!-- Arduino to GSM -->
+                    <path id="wire3" d="M 630 280 L 740 280 L 740 150 L 850 150" 
+                          fill="none" stroke="url(#pulseGradient)" stroke-width="3" class="wire"/>
+                    
+                    <!-- Arduino to Buzzer -->
+                    <path id="wire4" d="M 630 320 L 740 320 L 740 450 L 850 450" 
+                          fill="none" stroke="url(#pulseGradient)" stroke-width="3" class="wire"/>
+                    
+                    <!-- Power to Arduino -->
+                    <path id="wire5" d="M 500 130 L 500 200 L 540 200 L 540 250" 
+                          fill="none" stroke="#ff0000" stroke-width="3" stroke-dasharray="5,5" class="wire"/>
+                    
+                    <!-- Signal Flow Indicators -->
+                    <circle class="signal-pulse" id="pulse1" r="6" fill="#6366f1" filter="url(#glow)" opacity="0">
+                        <animateMotion dur="2s" repeatCount="1" fill="freeze">
+                            <mpath href="#wire1"/>
+                        </animateMotion>
+                    </circle>
+                    
+                    <circle class="signal-pulse" id="pulse2" r="6" fill="#6366f1" filter="url(#glow)" opacity="0">
+                        <animateMotion dur="2s" repeatCount="1" fill="freeze" begin="0.1s">
+                            <mpath href="#wire2"/>
+                        </animateMotion>
+                    </circle>
+                    
+                    <circle class="signal-pulse" id="pulse3" r="6" fill="#ec4899" filter="url(#glow)" opacity="0">
+                        <animateMotion dur="2s" repeatCount="1" fill="freeze" begin="0.5s">
+                            <mpath href="#wire3"/>
+                        </animateMotion>
+                    </circle>
+                    
+                    <circle class="signal-pulse" id="pulse4" r="6" fill="#ec4899" filter="url(#glow)" opacity="0">
+                        <animateMotion dur="2s" repeatCount="1" fill="freeze" begin="0.5s">
+                            <mpath href="#wire4"/>
+                        </animateMotion>
+                    </circle>
+                    
+                    <!-- Labels -->
+                    <text x="235" y="130" fill="#6366f1" font-size="11" font-weight="bold">Input Signal →</text>
+                    <text x="235" y="470" fill="#6366f1" font-size="11" font-weight="bold">Input Signal →</text>
+                    <text x="680" y="270" fill="#ec4899" font-size="11" font-weight="bold">SMS Alert →</text>
+                    <text x="680" y="440" fill="#ec4899" font-size="11" font-weight="bold">Sound Alert →</text>
+                    <text x="510" y="180" fill="#ff0000" font-size="10">Power Supply</text>
+                    <text x="920" y="200" fill="#10b981" font-size="9" id="wirelessLabel" opacity="0">Wireless SMS ~~~></text>
+                </svg>
+                
+                <div class="diagram-legend">
+                    <h4><i class="fas fa-info-circle"></i> Signal Flow</h4>
+                    <div class="legend-items">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: linear-gradient(90deg, #6366f1, #8b5cf6);"></span>
+                            <span>Input Signals (Sensor → Arduino)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: linear-gradient(90deg, #ec4899, #8b5cf6);"></span>
+                            <span>Output Signals (Arduino → Alerts)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #ff0000;"></span>
+                            <span>Power Supply</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-dot"></span>
+                            <span>Moving pulses show real-time signal flow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Summary -->
+    <section id="benefits" class="benefits-summary">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Advantages</span>
+                <h2 class="section-title">Why Choose Our System?</h2>
+                <p class="section-description">Unmatched performance and reliability</p>
+            </div>
+            <div class="benefits-comparison">
+                <div class="comparison-card advantage">
+                    <h3><i class="fas fa-check-circle"></i> Our Advantages</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Low cost and portable</li>
+                        <li><i class="fas fa-check"></i> No internet required</li>
+                        <li><i class="fas fa-check"></i> Works in all weather conditions</li>
+                        <li><i class="fas fa-check"></i> Very low false alarm rate</li>
+                        <li><i class="fas fa-check"></i> Minimal maintenance required</li>
+                        <li><i class="fas fa-check"></i> Instant dual alerts (buzzer + SMS)</li>
+                        <li><i class="fas fa-check"></i> Hidden and tamper-resistant</li>
+                        <li><i class="fas fa-check"></i> Perfect for off-grid locations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Team</span>
+                <h2 class="section-title">Meet the Innovators</h2>
+                <p class="section-description">Dedicated professionals behind this groundbreaking project</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>JEYA KRISHNAN T</h3>
+                    <p class="team-role">Software & Hardware Lead</p>
+                    <p class="team-description">Handling software and hardware components integration</p>
+                    <div class="team-skills">
+                        <span class="skill-tag"><i class="fas fa-code"></i> Software</span>
+                        <span class="skill-tag"><i class="fas fa-microchip"></i> Hardware</span>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-icon">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3>KIASER RAHMAN M</h3>
+                    <p class="team-role">Hardware & Analytics Specialist</p>
+                    <p class="team-description">Handling hardware components and analytics</p>
+                    <div class="team-skills">
+                        <span class="skill-tag"><i class="fas fa-tools"></i> Hardware</span>
+                        <span class="skill-tag"><i class="fas fa-chart-line"></i> Analytics</span>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-icon">
+                        <i class="fas fa-user-edit"></i>
+                    </div>
+                    <h3>HARISH N</h3>
+                    <p class="team-role">Documentation Lead</p>
+                    <p class="team-description">Comprehensive project documentation and research</p>
+                    <div class="team-skills">
+                        <span class="skill-tag"><i class="fas fa-file-alt"></i> Documentation</span>
+                        <span class="skill-tag"><i class="fas fa-book"></i> Research</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact Us</span>
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-description">Have questions? We'd love to hear from you</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p>jeykrish497@gmail.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <p>+91 9342781487</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Karur, Tamil Nadu, India</p>
+                    </div>
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-shield-alt"></i> SecureStep</h3>
+                    <p>Innovation for a better tomorrow. Advanced footstep detection for critical security applications.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#problem">Problem</a></li>
+                        <li><a href="#solution">Solution</a></li>
+                        <li><a href="#components">Components</a></li>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SecureStep. All rights reserved. | Innovation Project 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
